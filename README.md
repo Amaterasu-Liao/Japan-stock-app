@@ -1,0 +1,2 @@
+# Japan-stock-app
+Stock
